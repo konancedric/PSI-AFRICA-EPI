@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan serve:*)",
+      "Bash(composer install:*)",
+      "Bash(nul)",
+      "Bash(more:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(php artisan migrate:*)",
+      "Bash(php artisan tinker:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
